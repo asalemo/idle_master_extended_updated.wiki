@@ -1,14 +1,15 @@
 Welcome to the idle_master_extended_updated wiki!
 
-Idle Master Extended Updated is a Windows x64 desktop tool for tracking remaining Steam trading-card drops and managing per-game Steam helpers. Start with the [RC2 release for Windows x64](https://github.com/asalemo/idle_master_extended_updated/releases/tag/v1.11.0-rc.2).
+Idle Master Extended Updated is a Windows x64 desktop tool for tracking remaining Steam trading-card drops and managing per-game Steam helpers. Start with the [RC3 release for Windows x64](https://github.com/asalemo/idle_master_extended_updated/releases/tag/v1.11.0-rc.3).
 
-- [Getting started](Getting-started) covers installation, sign-in and choosing a mode.
+- [Getting started](Getting-started) covers Steam sign-in, switching languages and testing a single game in RC3.
 - [Test a single game](Test-a-single-game) walks through finding an installed title, checking the Steam confirmation and stopping the test.
 - [Diagnostics and recovery](Diagnostics-and-recovery) explains startup states, retries and useful bug reports.
 - [Building from source](Building-from-source) covers the two solutions and release layout.
 - [Linux portability](Linux-portability) describes the current platform dependencies and a possible migration path.
 
-## Guides en français
+## Guides en franï¿½ais
 
+- [Premiers pas avec la RC3](Premiers-pas) pour se connecter Ã  Steam, changer de langue et tester un jeu.
 - [Tester un seul jeu sous Windows](Tester-un-seul-jeu)
 - [Lire les erreurs dans Diagnostics](Lire-les-erreurs-dans-Diagnostics)
