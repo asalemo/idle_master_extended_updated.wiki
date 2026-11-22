@@ -26,3 +26,5 @@ Le test utilise le client Steam connecté et fonctionne même avant la connexion
 ## Quand le compteur de cartes reste inchangé
 
 Dans la file automatique, un jeu actif seul cède sa place à la première vérification réussie qui confirme le même nombre positif de cartes après au moins deux heures d’observation. Un changement du compteur, une lecture en échec ou une pause remet la durée à zéro. Le jeu reste admissible pour un autre tour. Ouvre **Diagnostics** pour lire le titre, son AppID, les cartes restantes et la durée en heures et minutes. Si lui seul est admissible, il reste actif. Le test manuel d’un jeu conserve son fonctionnement habituel.
+
+[Vérifier le passage au jeu suivant après deux heures](Verifier-la-rotation-RC5)

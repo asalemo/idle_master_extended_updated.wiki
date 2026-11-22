@@ -32,3 +32,5 @@ Pause before switching accounts or starting another session of the application.
 ## When a game stops dropping cards
 
 In the automatic queue, a solo game moves aside at the first successful check at least two hours after its positive remaining count was first observed unchanged. A changed count, failed read or pause restarts the observation. The game stays eligible for another turn. Open **Diagnostics** for the title, AppID, remaining count and elapsed hours and minutes. If there is no other eligible game, it stays active. This rule applies to automatic solo idling, not the manual single-game test.
+
+[Verify the switch to the next game after two hours](Verify-RC5-game-rotation)

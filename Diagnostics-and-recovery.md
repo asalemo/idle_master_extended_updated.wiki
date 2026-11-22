@@ -28,3 +28,5 @@ Read or copy the details before closing Idle Master. RC5 keeps Diagnostics in me
 ## Two hours without a change
 
 An entry such as “Card drops remaining: 4, unchanged for 2 h 15 min. Moving to the next game.” records a queue decision. The duration starts with a successful card check and is reported at a later check. With only one eligible game, Diagnostics explains why it stays active. Entries last for the current run.
+
+[Verify the switch to the next game after two hours](Verify-RC5-game-rotation)

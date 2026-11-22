@@ -28,3 +28,5 @@ Lis ou copie les détails avant de fermer Idle Master. La RC5 conserve les diagn
 ## Deux heures sans changement
 
 Une entrée comme « 4 cartes restantes depuis 2 h 15 min. Passage au jeu suivant. » indique pourquoi la file a avancé. La durée commence à la première lecture réussie du compteur et est affichée lors d’une vérification ultérieure. Si un seul jeu est admissible, Diagnostics indique pourquoi il reste actif. Les entrées restent en mémoire pendant cette exécution.
+
+[Vérifier le passage au jeu suivant après deux heures](Verifier-la-rotation-RC5)
