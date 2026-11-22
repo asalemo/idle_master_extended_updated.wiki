@@ -1,18 +1,22 @@
-## Read the status
+# Read an error in Diagnostics
 
-**Starting** means the helper is launching. **Currently in-game** means the helper confirmed that its local Steam API initialization succeeded. The public profile and card-drop counter can update separately.
+In Windows RC2, a helper failure appears in the **Diagnostics** menu in the main window. The menu becomes visible after the first recorded problem. If the single-game test shows **Diagnostics**, close the test window first so you can use the main menu.
 
-After an unexpected exit, open **Diagnostics**. Entries show the time, game, AppID and available reason. The menu keeps the most recent 50 events of the session. Pause and normal game switches do not create failure entries.
+1. Open **Diagnostics** and select the entry for the affected title. Game entries show the most recent occurrence time, game name, AppID, reason and **Attempts**. Application-wide errors can appear without a game name.
+2. Read the reason. Repeated failures for the same AppID and reason update one entry and move it to the top. The number beside **Diagnostics** counts distinct problems. The menu keeps up to 50 for the current application session.
+3. Choose **Copy details** to copy the entry. If reporting an issue, include the release tag, Windows version and whether you used the single-game test or the automatic queue. Omit cookies and other sign-in values. [Report an issue](https://github.com/asalemo/idle_master_extended_updated/issues)
 
-| Message | What to check |
+| If the entry says… | What to do |
 | --- | --- |
-| Steam initialization failed | Open the desktop Steam client, sign in and verify the account can access that game. |
-| Steam library could not be loaded | Re-extract the complete Windows x64 package into one directory. |
-| Could not start steam-idle.exe | Verify the helper is present beside the main executable. The message includes the Windows launch error. |
-| Helper closed or unexpected exit code | Note the game, AppID, time and code, and whether other games continue. |
+| Steam initialization failed | Open the desktop Steam client, sign in, and check that the signed-in account can access the selected game. |
+| The native Steam library could not be loaded | Extract the complete RC2 Windows x64 ZIP into a fresh folder. Keep the DLLs beside the executables. |
+| Could not start steam-idle.exe | Check that the helper is beside IdleMasterExtended.exe. The rest of the entry gives the Windows launch error. |
+| The helper stopped unexpectedly, or an exit code is shown | Copy the entry, then test the same title once more. Record whether the same reason recurs. |
 
-## Retry
+## Retry the right game
 
-Failed games wait one minute before another automatic attempt. Use **File → Retry now** after correcting the problem. Pause stops pending helper retries. If Steam Community cannot verify the saved session on startup, the app keeps the saved values and checks again after a minute. An explicit expiry response asks you to sign in again.
+**During a single-game test**, a failed attempt ends the test. After fixing the cause, open **File → Test a game**, select the same title and click **Test a game**. The queue stays paused. [Single-game walkthrough](Test-a-single-game)
 
-When [reporting a problem](https://github.com/asalemo/idle_master_extended_updated/issues), include the release tag, Windows version, mode and diagnostic text. Remove account identifiers and authentication values from any attachments.
+**During automatic idling**, a failed helper waits one minute before its next attempt. The entry’s **Retry now** action is available while that game has a pending retry. **File → Retry now** retries all pending games. Pausing cancels pending helper retries.
+
+A Steam Community outage during startup is a separate condition. The application keeps the saved session and tries again after one minute. An explicit expiry response requires signing in again.
