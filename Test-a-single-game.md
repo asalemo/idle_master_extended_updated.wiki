@@ -1,5 +1,7 @@
 # Test a single game on Windows
 
+[Français](Tester-un-seul-jeu)
+
 Use this RC2 test to check whether the desktop Steam client recognizes one installed title. You can run it before setting up Steam Community sign-in for the automatic card queue.
 
 1. Open Steam on Windows and sign in to the account that owns the game. Extract the complete [RC2 Windows x64 ZIP](https://github.com/asalemo/idle_master_extended_updated/releases/tag/v1.11.0-rc.2) and open **IdleMasterExtended.exe**.

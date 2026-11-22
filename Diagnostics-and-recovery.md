@@ -1,5 +1,7 @@
 # Read an error in Diagnostics
 
+[Français](Lire-les-erreurs-dans-Diagnostics)
+
 In Windows RC2, a helper failure appears in the **Diagnostics** menu in the main window. The menu becomes visible after the first recorded problem. If the single-game test shows **Diagnostics**, close the test window first so you can use the main menu.
 
 1. Open **Diagnostics** and select the entry for the affected title. Game entries show the most recent occurrence time, game name, AppID, reason and **Attempts**. Application-wide errors can appear without a game name.

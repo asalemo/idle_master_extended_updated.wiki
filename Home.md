@@ -7,3 +7,8 @@ Idle Master Extended Updated is a Windows x64 desktop tool for tracking remainin
 - [Diagnostics and recovery](Diagnostics-and-recovery) explains startup states, retries and useful bug reports.
 - [Building from source](Building-from-source) covers the two solutions and release layout.
 - [Linux portability](Linux-portability) describes the current platform dependencies and a possible migration path.
+
+## Guides en français
+
+- [Tester un seul jeu sous Windows](Tester-un-seul-jeu)
+- [Lire les erreurs dans Diagnostics](Lire-les-erreurs-dans-Diagnostics)
