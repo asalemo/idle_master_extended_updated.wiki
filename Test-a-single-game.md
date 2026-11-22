@@ -2,9 +2,9 @@
 
 [Fran�ais](Tester-un-seul-jeu)
 
-Use this RC3 test to check whether the desktop Steam client recognizes one installed title. You can run it before setting up Steam Community sign-in for the automatic card queue.
+Use this RC4 test to check whether the desktop Steam client recognizes one installed title. You can run it before setting up Steam Community sign-in for the automatic card queue.
 
-1. Open Steam on Windows and sign in to the account that owns the game. Extract the complete [RC3 Windows x64 ZIP](https://github.com/asalemo/idle_master_extended_updated/releases/download/v1.11.0-rc.3/IdleMasterExtended-1.11.0-rc.3-win-x64.zip) and open **IdleMasterExtended.exe**.
+1. Open Steam on Windows and sign in to the account that owns the game. Extract the complete [RC4 Windows x64 ZIP](https://github.com/asalemo/idle_master_extended_updated/releases/download/v1.11.0-rc.4/IdleMasterExtended-1.11.0-rc.4-win-x64.zip) and open **IdleMasterExtended.exe**.
 2. Choose **File → Test a game**. When **Reading Steam libraries…** finishes, type part of the title or its exact numeric AppID. The list comes from installed titles on accessible Steam library drives. If a title is missing, check its installation and library drive in Steam.
 3. Select the title and click **Test a game**. This pauses the automatic queue and starts one helper. The status first shows **Starting…**.
 4. Look for **Steam confirmed in … s**, alongside the game name and AppID. This means the helper initialized its local Steam session. To check the activity other people might see, look at the game title in Steam’s Friends list. Card drops have their own timing.

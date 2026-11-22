@@ -2,7 +2,7 @@
 
 [Fran�ais](Lire-les-erreurs-dans-Diagnostics)
 
-In Windows RC3, a helper failure appears in the **Diagnostics** menu in the main window. The menu becomes visible after the first recorded problem. If the single-game test shows **Diagnostics**, close the test window first so you can use the main menu.
+In Windows RC4, a helper failure appears in the **Diagnostics** menu in the main window. The menu becomes visible after the first recorded problem. If the single-game test shows **Diagnostics**, close the test window first so you can use the main menu.
 
 1. Open **Diagnostics** and select the entry for the affected title. Game entries show the most recent occurrence time, game name, AppID, reason and **Attempts**. Application-wide errors can appear without a game name.
 2. Read the reason. Repeated failures for the same AppID and reason update one entry and move it to the top. The number beside **Diagnostics** counts distinct problems. The menu keeps up to 50 for the current application session.
@@ -11,7 +11,7 @@ In Windows RC3, a helper failure appears in the **Diagnostics** menu in the main
 | If the entry says… | What to do |
 | --- | --- |
 | Steam initialization failed | Open the desktop Steam client, sign in, and check that the signed-in account can access the selected game. |
-| The native Steam library could not be loaded | Extract the complete RC3 Windows x64 ZIP into a fresh folder. Keep the DLLs beside the executables. |
+| The native Steam library could not be loaded | Extract the complete RC4 Windows x64 ZIP into a fresh folder. Keep the DLLs beside the executables. |
 | Could not start steam-idle.exe | Check that the helper is beside IdleMasterExtended.exe. The rest of the entry gives the Windows launch error. |
 | The helper stopped unexpectedly, or an exit code is shown | Copy the entry, then test the same title once more. Record whether the same reason recurs. |
 
@@ -21,4 +21,6 @@ In Windows RC3, a helper failure appears in the **Diagnostics** menu in the main
 
 **During automatic idling**, a failed helper waits one minute before its next attempt. The entry’s **Retry now** action is available while that game has a pending retry. **File → Retry now** retries all pending games. Pausing cancels pending helper retries.
 
-A Steam Community outage during startup is a separate condition. The application keeps the saved session and tries again after one minute. An explicit expiry response requires signing in again.
+A Steam Community outage during startup is a separate condition. The application keeps the current session in memory and tries again after one minute. An explicit expiry response requires signing in again.
+
+Read or copy the details before closing Idle Master. RC4 keeps Diagnostics in memory for the current run.

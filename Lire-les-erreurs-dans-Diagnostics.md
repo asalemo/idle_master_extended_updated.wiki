@@ -2,7 +2,7 @@
 
 [English](Diagnostics-and-recovery)
 
-Dans la RC3 Windows, le menu **Diagnostics** apparaît dans la fenêtre principale dès le premier problème enregistré. Si le test d’un jeu affiche **Diagnostics**, ferme la fenêtre du test pour accéder à ce menu.
+Dans la RC4 Windows, le menu **Diagnostics** apparaît dans la fenêtre principale dès le premier problème enregistré. Si le test d’un jeu affiche **Diagnostics**, ferme la fenêtre du test pour accéder à ce menu.
 
 1. Ouvre **Diagnostics** et sélectionne l’entrée du jeu. Tu y trouveras l’heure de la dernière occurrence, le nom du jeu, son AppID, la raison et le nombre de **Tentatives**. Une erreur générale peut apparaître sans nom de jeu.
 2. Lis la raison. Si le même problème se reproduit pour le même AppID, son compteur augmente et l’entrée remonte en tête. Le nombre à côté de **Diagnostics** compte les problèmes distincts. Le menu en conserve jusqu’à 50 pour la session en cours.
@@ -11,7 +11,7 @@ Dans la RC3 Windows, le menu **Diagnostics** apparaît dans la fenêtre principa
 | Message affiché | Que vérifier ? |
 | --- | --- |
 | Échec de l’initialisation de Steam | Ouvre le client Steam, connecte-toi et vérifie que le compte a accès au jeu choisi. |
-| Impossible de charger la bibliothèque native Steam | Extrais toute l’archive ZIP de la RC3 Windows x64 dans un nouveau dossier. Les DLL doivent rester à côté des exécutables. |
+| Impossible de charger la bibliothèque native Steam | Extrais toute l’archive ZIP de la RC4 Windows x64 dans un nouveau dossier. Les DLL doivent rester à côté des exécutables. |
 | Impossible de lancer steam-idle.exe | Vérifie que cet auxiliaire se trouve à côté de IdleMasterExtended.exe. La suite du message précise l’erreur Windows. |
 | Le programme auxiliaire s’est arrêté ou un code de sortie apparaît | Copie l’entrée, relance une fois le test du même titre et note si la même raison réapparaît. |
 
@@ -21,4 +21,6 @@ Dans la RC3 Windows, le menu **Diagnostics** apparaît dans la fenêtre principa
 
 **Pendant le traitement automatique**, un auxiliaire en échec attend une minute avant de réessayer. L’action **Réessayer maintenant** de l’entrée est disponible tant qu’un nouvel essai est prévu pour ce jeu. **Fichier → Réessayer maintenant** relance tous les jeux en attente. Mettre la file en pause annule les relances prévues.
 
-Si Steam Community est indisponible au démarrage, l’application conserve la session enregistrée et réessaie après une minute. Si Steam confirme que la session a expiré, reconnecte-toi.
+Si Steam Community est indisponible au démarrage, l’application conserve la session en mémoire et réessaie après une minute. Si Steam confirme que la session a expiré, reconnecte-toi.
+
+Lis ou copie les détails avant de fermer Idle Master. La RC4 conserve les diagnostics en mémoire pour la session en cours.

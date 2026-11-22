@@ -1,16 +1,17 @@
 [English](Getting-started)
 
-## Installer la RC3 sous Windows x64
+## Installer la RC4 sous Windows x64
 
-Télécharge le [ZIP Windows de la RC3](https://github.com/asalemo/idle_master_extended_updated/releases/download/v1.11.0-rc.3/IdleMasterExtended-1.11.0-rc.3-win-x64.zip) et extrais toute l’archive dans un nouveau dossier. Garde les dossiers `Languages` et `runtimes` ainsi que les autres fichiers à côté de `IdleMasterExtended.exe`. Ouvre le client Steam, connecte-toi au compte qui possède tes jeux, puis lance `IdleMasterExtended.exe`.
+Télécharge le [ZIP Windows de la RC4](https://github.com/asalemo/idle_master_extended_updated/releases/download/v1.11.0-rc.4/IdleMasterExtended-1.11.0-rc.4-win-x64.zip) et extrais toute l’archive dans un nouveau dossier. Garde les dossiers `Languages` et `runtimes` ainsi que les autres fichiers à côté de `IdleMasterExtended.exe`. Ouvre le client Steam, connecte-toi au compte qui possède tes jeux, puis lance `IdleMasterExtended.exe`.
 
 ## Se connecter à la communauté Steam
 
-1. Dans la fenêtre principale, clique sur **Se connecter**. La page de connexion de Steam s’ouvre dans une fenêtre privée Microsoft Edge WebView2.
-2. Connecte-toi au même compte et valide la demande Steam Guard si elle apparaît.
-3. Clique sur **Utiliser ce compte Steam**. L’application détecte ton SteamID public et revient à la fenêtre principale. Tu n’as aucun identifiant à rechercher ni aucun cookie à copier.
+Dans la fenêtre principale, clique sur **Se connecter**, puis choisis l’une des deux méthodes.
 
-Cette connexion permet à la file automatique de lire tes badges Steam. Cliquer sur **Se déconnecter** ou quitter Idle Master ferme la session privée. Si la page de connexion ne s’ouvre pas, vérifie que le runtime Microsoft Edge WebView2 est installé.
+- **Se connecter avec Steam** ouvre la page officielle de Steam dans une fenêtre WebView2 privée. Connecte-toi au même compte que dans le client Steam, valide Steam Guard si nécessaire, puis clique sur **Utiliser ce compte Steam**.
+- **Saisir les informations de session** ouvre le formulaire manuel. Renseigne tes propres valeurs `sessionid` et `steamLoginSecure`. Le cookie parental est facultatif. Clique sur **Mettre à jour** pour valider la session. Garde ces valeurs hors des captures d’écran et des rapports de problème.
+
+Clique sur **Se déconnecter** ou ferme Idle Master pour terminer la session. Les préférences, comme la langue et les listes de jeux, sont conservées. Les champs manuels, les compteurs d’activité et les diagnostics restent en mémoire. La RC4 n’écrit pas de journal d’erreurs de l’application. La connexion par navigateur nécessite le runtime Microsoft Edge WebView2 et utilise un profil privé temporaire. L’application tente de le supprimer à la fermeture. Un arrêt forcé peut laisser des fichiers temporaires. La RC4 efface les anciens champs de session de la configuration active. Des fichiers créés par une ancienne installation peuvent subsister.
 
 ## Changer la langue de l’interface
 

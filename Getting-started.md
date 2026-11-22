@@ -1,16 +1,17 @@
 [Français](Premiers-pas)
 
-## Install RC3 on Windows x64
+## Install RC4 on Windows x64
 
-Download the [RC3 Windows ZIP](https://github.com/asalemo/idle_master_extended_updated/releases/download/v1.11.0-rc.3/IdleMasterExtended-1.11.0-rc.3-win-x64.zip) and extract the entire archive to a new folder. Keep `Languages`, `runtimes` and the other files beside `IdleMasterExtended.exe`. Open the Steam desktop client, sign in to the account that owns your games, then run `IdleMasterExtended.exe`.
+Download the [RC4 Windows ZIP](https://github.com/asalemo/idle_master_extended_updated/releases/download/v1.11.0-rc.4/IdleMasterExtended-1.11.0-rc.4-win-x64.zip) and extract the entire archive to a new folder. Keep `Languages`, `runtimes` and the other files beside `IdleMasterExtended.exe`. Open the Steam desktop client, sign in to the account that owns your games, then run `IdleMasterExtended.exe`.
 
 ## Sign in to Steam Community
 
-1. In the main window, select **Sign In**. Steam’s sign-in page opens in a private Microsoft Edge WebView2 window.
-2. Sign in to the same account and complete Steam Guard if prompted.
-3. Select **Use this Steam account**. The app detects your public SteamID and returns to the main window. You don’t need to find your SteamID or copy cookies.
+Select **Sign In** in the main window, then choose either method.
 
-This connection lets the automatic queue read your Steam badges. Selecting **Sign Out** or quitting Idle Master ends the private session. If the sign-in page cannot open, check that the Microsoft Edge WebView2 Runtime is installed.
+- **Sign in with Steam** opens Steam’s official page in a private WebView2 window. Sign in to the same account as the desktop client, complete Steam Guard if prompted, then select **Use this Steam account**.
+- **Enter session details manually** opens the session form. Enter your own `sessionid` and `steamLoginSecure`. The parental cookie is optional. Select **Update** to validate the session. Keep these values out of screenshots and issue reports.
+
+Sign out or close Idle Master to end the session. Preferences such as interface language and game lists persist. Manual session values, activity counters and Diagnostics stay in memory. RC4 does not write an application error log. Browser sign-in requires Microsoft Edge WebView2 Runtime and uses a temporary private profile. The application attempts to remove it at shutdown. A forced exit may leave temporary files. RC4 clears obsolete session values from the active settings; older installations can still contain files they created.
 
 ## Change the interface language
 
