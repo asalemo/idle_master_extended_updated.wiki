@@ -13,6 +13,8 @@ Select **Sign In** in the main window, then choose either method.
 
 Sign out or close Idle Master to end the session. Preferences such as interface language and game lists persist. Manual session values, activity counters and Diagnostics stay in memory. RC4 does not write an application error log. Browser sign-in requires Microsoft Edge WebView2 Runtime and uses a temporary private profile. The application attempts to remove it at shutdown. A forced exit may leave temporary files. RC4 clears obsolete session values from the active settings; older installations can still contain files they created.
 
+[Verify both sign-in methods and privacy after exit](RC4-sign-in-privacy-test)
+
 ## Change the interface language
 
 Open **File → Settings → Interface Language**. Choose a language by its native name, or **Windows language** to follow Windows. Select **Accept** and restart Idle Master. If you were using the private Steam Community session, sign in again after the restart.

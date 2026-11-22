@@ -13,6 +13,8 @@ Dans la fenêtre principale, clique sur **Se connecter**, puis choisis l’une d
 
 Clique sur **Se déconnecter** ou ferme Idle Master pour terminer la session. Les préférences, comme la langue et les listes de jeux, sont conservées. Les champs manuels, les compteurs d’activité et les diagnostics restent en mémoire. La RC4 n’écrit pas de journal d’erreurs de l’application. La connexion par navigateur nécessite le runtime Microsoft Edge WebView2 et utilise un profil privé temporaire. L’application tente de le supprimer à la fermeture. Un arrêt forcé peut laisser des fichiers temporaires. La RC4 efface les anciens champs de session de la configuration active. Des fichiers créés par une ancienne installation peuvent subsister.
 
+[Vérifier les deux connexions et la confidentialité après fermeture](Verifier-la-confidentialite-RC4)
+
 ## Changer la langue de l’interface
 
 Ouvre **Fichier → Réglages → Langue de l’interface**. Si l’application est en anglais, le chemin est **File → Settings → Interface Language**. Choisis **français**, une autre langue ou **Langue de Windows** pour suivre la langue du système. Clique sur **Accepter** (**Accept** en anglais), puis redémarre Idle Master. Si tu utilisais la session privée Steam, reconnecte-toi après le redémarrage.
