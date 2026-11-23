@@ -1,8 +1,8 @@
 [Français](Premiers-pas)
 
-## Install RC5 on Windows x64
+## Install RC6 on Windows x64
 
-Download the [RC5 Windows ZIP](https://github.com/asalemo/idle_master_extended_updated/releases/download/v1.11.0-rc.5/IdleMasterExtended-1.11.0-rc.5-win-x64.zip) and extract the entire archive to a new folder. Keep `Languages`, `runtimes` and the other files beside `IdleMasterExtended.exe`. Open the Steam desktop client, sign in to the account that owns your games, then run `IdleMasterExtended.exe`.
+Download the [RC6 Windows ZIP](https://github.com/asalemo/idle_master_extended_updated/releases/download/v1.11.0-rc.6/IdleMasterExtended-1.11.0-rc.6-win-x64.zip) and extract the entire archive to a new folder. Keep `Languages`, `runtimes` and the other files beside `IdleMasterExtended.exe`. Open the Steam desktop client, sign in to the account that owns your games, then run `IdleMasterExtended.exe`.
 
 ## Sign in to Steam Community
 
@@ -11,9 +11,9 @@ Select **Sign In** in the main window, then choose either method.
 - **Sign in with Steam** opens Steam’s official page in a private WebView2 window. Sign in to the same account as the desktop client, complete Steam Guard if prompted, then select **Use this Steam account**.
 - **Enter session details manually** opens the session form. Enter your own `sessionid` and `steamLoginSecure`. The parental cookie is optional. Select **Update** to validate the session. Keep these values out of screenshots and issue reports.
 
-Sign out or close Idle Master to end the session. Preferences such as interface language and game lists persist. Manual session values, activity counters and Diagnostics stay in memory. RC5 does not write an application error log. Browser sign-in requires Microsoft Edge WebView2 Runtime and uses a temporary private profile. The application attempts to remove it at shutdown. A forced exit may leave temporary files. RC5 clears obsolete session values from the active settings; older installations can still contain files they created.
+Sign out or close Idle Master to end the session. Preferences such as interface language and game lists persist. Manual session values, activity counters and Diagnostics stay in memory. RC6 does not write an application error log. Browser sign-in requires Microsoft Edge WebView2 Runtime and uses a temporary private profile. The application attempts to remove it at shutdown. A forced exit may leave temporary files. RC6 clears obsolete session values from the active settings; older installations can still contain files they created.
 
-[Verify both sign-in methods and privacy after exit](RC5-sign-in-privacy-test)
+[Verify both sign-in methods and privacy after exit](RC6-sign-in-privacy-test)
 
 ## Change the interface language
 
@@ -31,6 +31,6 @@ Pause before switching accounts or starting another session of the application.
 
 ## When a game stops dropping cards
 
-In the automatic queue, a solo game moves aside at the first successful check at least two hours after its positive remaining count was first observed unchanged. A changed count, failed read or pause restarts the observation. The game stays eligible for another turn. Open **Diagnostics** for the title, AppID, remaining count and elapsed hours and minutes. If there is no other eligible game, it stays active. This rule applies to automatic solo idling, not the manual single-game test.
+In the automatic queue, a solo game moves aside at the first successful check at least the configured delay (120 minutes by default) after its positive remaining count was first observed unchanged. A changed count, failed read or pause restarts the observation. The game stays eligible for another turn. Open **Diagnostics** for the title, AppID, remaining count and elapsed hours and minutes. If there is no other eligible game, it stays active. This rule applies to automatic solo idling, not the manual single-game test.
 
-[Verify the switch to the next game after two hours](Verify-RC5-game-rotation)
+[Verify the switch to the next game with a three-minute test](Verify-RC6-game-rotation)

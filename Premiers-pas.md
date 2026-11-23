@@ -1,8 +1,8 @@
 [English](Getting-started)
 
-## Installer la RC5 sous Windows x64
+## Installer la RC6 sous Windows x64
 
-Télécharge le [ZIP Windows de la RC5](https://github.com/asalemo/idle_master_extended_updated/releases/download/v1.11.0-rc.5/IdleMasterExtended-1.11.0-rc.5-win-x64.zip) et extrais toute l’archive dans un nouveau dossier. Garde les dossiers `Languages` et `runtimes` ainsi que les autres fichiers à côté de `IdleMasterExtended.exe`. Ouvre le client Steam, connecte-toi au compte qui possède tes jeux, puis lance `IdleMasterExtended.exe`.
+Télécharge le [ZIP Windows de la RC6](https://github.com/asalemo/idle_master_extended_updated/releases/download/v1.11.0-rc.6/IdleMasterExtended-1.11.0-rc.6-win-x64.zip) et extrais toute l’archive dans un nouveau dossier. Garde les dossiers `Languages` et `runtimes` ainsi que les autres fichiers à côté de `IdleMasterExtended.exe`. Ouvre le client Steam, connecte-toi au compte qui possède tes jeux, puis lance `IdleMasterExtended.exe`.
 
 ## Se connecter à la communauté Steam
 
@@ -11,9 +11,9 @@ Dans la fenêtre principale, clique sur **Se connecter**, puis choisis l’une d
 - **Se connecter avec Steam** ouvre la page officielle de Steam dans une fenêtre WebView2 privée. Connecte-toi au même compte que dans le client Steam, valide Steam Guard si nécessaire, puis clique sur **Utiliser ce compte Steam**.
 - **Saisir les informations de session** ouvre le formulaire manuel. Renseigne tes propres valeurs `sessionid` et `steamLoginSecure`. Le cookie parental est facultatif. Clique sur **Mettre à jour** pour valider la session. Garde ces valeurs hors des captures d’écran et des rapports de problème.
 
-Clique sur **Se déconnecter** ou ferme Idle Master pour terminer la session. Les préférences, comme la langue et les listes de jeux, sont conservées. Les champs manuels, les compteurs d’activité et les diagnostics restent en mémoire. La RC5 n’écrit pas de journal d’erreurs de l’application. La connexion par navigateur nécessite le runtime Microsoft Edge WebView2 et utilise un profil privé temporaire. L’application tente de le supprimer à la fermeture. Un arrêt forcé peut laisser des fichiers temporaires. La RC5 efface les anciens champs de session de la configuration active. Des fichiers créés par une ancienne installation peuvent subsister.
+Clique sur **Se déconnecter** ou ferme Idle Master pour terminer la session. Les préférences, comme la langue et les listes de jeux, sont conservées. Les champs manuels, les compteurs d’activité et les diagnostics restent en mémoire. La RC6 n’écrit pas de journal d’erreurs de l’application. La connexion par navigateur nécessite le runtime Microsoft Edge WebView2 et utilise un profil privé temporaire. L’application tente de le supprimer à la fermeture. Un arrêt forcé peut laisser des fichiers temporaires. La RC6 efface les anciens champs de session de la configuration active. Des fichiers créés par une ancienne installation peuvent subsister.
 
-[Vérifier les deux connexions et la confidentialité après fermeture](Verifier-la-confidentialite-RC5)
+[Vérifier les deux connexions et la confidentialité après fermeture](Verifier-la-confidentialite-RC6)
 
 ## Changer la langue de l’interface
 
@@ -25,6 +25,6 @@ Le test utilise le client Steam connecté et fonctionne même avant la connexion
 
 ## Quand le compteur de cartes reste inchangé
 
-Dans la file automatique, un jeu actif seul cède sa place à la première vérification réussie qui confirme le même nombre positif de cartes après au moins deux heures d’observation. Un changement du compteur, une lecture en échec ou une pause remet la durée à zéro. Le jeu reste admissible pour un autre tour. Ouvre **Diagnostics** pour lire le titre, son AppID, les cartes restantes et la durée en heures et minutes. Si lui seul est admissible, il reste actif. Le test manuel d’un jeu conserve son fonctionnement habituel.
+Dans la file automatique, un jeu actif seul cède sa place à la première vérification réussie qui confirme le même nombre positif de cartes après le délai choisi (120 minutes par défaut). Un changement du compteur, une lecture en échec ou une pause remet la durée à zéro. Le jeu reste admissible pour un autre tour. Ouvre **Diagnostics** pour lire le titre, son AppID, les cartes restantes et la durée en heures et minutes. Si lui seul est admissible, il reste actif. Le test manuel d’un jeu conserve son fonctionnement habituel.
 
-[Vérifier le passage au jeu suivant après deux heures](Verifier-la-rotation-RC5)
+[Vérifier le passage au jeu suivant avec un essai de trois minutes](Verifier-la-rotation-RC6)
