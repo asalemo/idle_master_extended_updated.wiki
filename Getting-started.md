@@ -48,3 +48,16 @@ For an already tracked game, an absent or unreadable counter should preserve the
 3. Open **File → Game queue**. Check active, waiting and deferred titles and the session totals. Select a waiting title and choose **Move to front**. Verify it becomes active after the transition. Choose **Skip now** and verify the current title moves aside.
 4. For the active solo game, choose **Keep this game active**. Check that the main window indicates suspended rotation. Choose **Resume rotation** for the timed test. At a successful check after three minutes at the same positive count, verify that another title starts. In **Diagnostics**, check the previous AppID, count and elapsed time. A changed count, failed read or pause restarts observation. With only one eligible title the game stays active.
 5. Compare the session totals before and after a queue change. Moving a title alone should not add a drop. A confirmed decrease counts per game. On a large library with default sorting, an eligible helper can start before all badge pages finish loading. Restore **120 minutes** after the test if desired.
+
+### Compare the Steam badge and verify automatic rotation in three minutes
+
+1. Sign in to Idle Master and the Steam desktop client with the same account. In **File → Settings**, select individual idling, set the delay to **3 minutes**, then select **Accept**. In **File → Game queue**, check that another eligible title is waiting. Select **Resume rotation** if it appears.
+2. Note the active title and open its badge from [My Steam badges](https://steamcommunity.com/my/badges/). Record the number of **card drops remaining**. Click the count in Idle Master. Wait for the last confirmed read time to update, then record the RC8 count. Matching values pass the comparison.
+3. Let the automatic queue run and watch **Unchanged**. The observation may have started before you clicked. A count decrease, a pause or a failed read resets the timer. Leave the manual queue controls alone during this observation.
+4. At the first successful read after at least three minutes at the same positive count, check that another title becomes active. In **Diagnostics**, find the previous title and AppID and record the duration. For example: “Card drops remaining: 4, unchanged for 0 h 3 min. Moving to the next game.” If the title stays active, record the displayed status (only eligible game, rotation suspended or read failed). Once the delay has elapsed, you can click the count to request another read.
+
+**Copyable result template**
+
+`Steam badge: __ | RC8 after confirmed read: __ | Duration in Diagnostics: __ | Next game: yes/no`
+
+If there is no entry, write “no entry” in the duration field. No credentials or cookies are needed. After testing, you can restore **120 minutes**.

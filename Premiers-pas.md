@@ -42,3 +42,16 @@ Pour un jeu déjà suivi, si le compteur est absent ou illisible, le dernier nom
 3. Ouvre **Fichier → File de jeux**. Vérifie les titres actifs, en attente et reportés ainsi que les totaux de session. Sélectionne un titre en attente et clique sur **Remettre en tête**. Vérifie qu’il devient actif après la transition. Clique sur **Passer maintenant** et vérifie que le titre courant cède sa place.
 4. Sur le jeu actif seul, clique sur **Garder ce jeu actif**. Vérifie que la fenêtre principale indique la suspension de la rotation. Choisis **Reprendre la rotation** pour le test chronométré. Lorsqu’une lecture réussie confirme le même compteur positif après trois minutes, vérifie qu’un autre jeu démarre. Dans **Diagnostics**, retrouve l’AppID précédent, le compteur et la durée. Un changement de compteur, une lecture en échec ou une pause remet la mesure à zéro. Avec un seul titre admissible, le jeu reste actif.
 5. Compare les totaux de session avant et après une commande de file. Déplacer un titre seul ne doit ajouter aucune carte. Une baisse confirmée est comptée par jeu. Sur une grande bibliothèque avec le tri par défaut, un auxiliaire admissible peut démarrer pendant le chargement des autres pages. Tu peux ensuite rétablir **120 minutes**.
+
+### Comparer le badge Steam et vérifier la rotation automatique en trois minutes
+
+1. Connecte Idle Master et le client Steam au même compte. Dans **Fichier → Réglages**, choisis le traitement individuel, règle le délai sur **3 minutes**, puis clique sur **Accepter**. Dans **Fichier → File de jeux**, vérifie qu’un autre titre admissible attend. Si **Reprendre la rotation** apparaît, clique dessus.
+2. Note le titre actif et ouvre son badge depuis [Mes badges Steam](https://steamcommunity.com/my/badges/). Relève le nombre de **cartes restant à obtenir**. Clique sur le compteur dans Idle Master. Attends que l’heure de la dernière lecture confirmée s’actualise, puis relève le nombre affiché par la RC8. Si les deux nombres sont identiques, la comparaison est réussie.
+3. Laisse la file fonctionner seule et suis **Compteur inchangé**. La mesure peut avoir commencé avant ton clic. Une baisse du compteur, une pause ou une lecture en échec remet le délai à zéro. Pendant cette observation, laisse de côté les commandes manuelles de la file.
+4. À la première lecture réussie après au moins trois minutes au même compteur positif, vérifie qu’un autre titre devient actif. Dans **Diagnostics**, retrouve le titre et l’AppID précédents et relève la durée. Exemple pour quatre cartes : « 4 cartes restantes depuis 0 h 3 min. Passage au jeu suivant. » Si le titre reste actif, relève le statut affiché (seul jeu admissible, rotation suspendue ou lecture échouée). Si le délai est écoulé, tu peux cliquer sur le compteur pour demander une lecture.
+
+**Modèle de résultat à copier**
+
+`Badge Steam : __ | RC8 après lecture confirmée : __ | Durée dans Diagnostics : __ | Jeu suivant : oui/non`
+
+Si aucune entrée n’apparaît, écris « aucune entrée » dans le champ de durée. Aucun identifiant ni cookie n’est nécessaire. Après l’essai, tu peux rétablir **120 minutes**.
