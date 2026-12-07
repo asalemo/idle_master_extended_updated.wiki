@@ -12,6 +12,12 @@ Select your language under **File → Settings** and restart Idle Master. Open *
 
 Games marked **Private** in Steam are skipped when the privacy check succeeds. Diagnostics names the skipped title and its AppID. Steam awards the cards and the app reads the badge count.
 
+## Filter owned games and check cards remaining
+
+1. After Idle Master reads your badges, open **File → Game queue** and select **Owned and not installed**. Steam must confirm ownership and the badge must show at least one drop remaining. Games last associated with a disconnected Steam library are left out because their installation state cannot be verified.
+2. Open **File → Cards remaining** to see a thumbnail, the last confirmed badge count and the known status for each game with cards remaining. Games at zero disappear from this view. A private game can appear here with its status and stays outside the automatic queue.
+3. To verify a counter, compare the entry with the corresponding badge in Steam. If a read failed, check the last confirmed value before drawing a conclusion. A rotation reports the time without a confirmed change. The reason why Steam did not award a card may be unknown.
+
 <a name="test-the-rc8-card-counter"></a>
 <a name="test-the-rc8-game-queue"></a>
 <a name="compare-the-steam-badge-and-verify-automatic-rotation-in-three-minutes"></a>
